@@ -1,0 +1,23 @@
+# Local settings and generated files
+.vscode/
+.idea/
+.env*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
+# Keep session data, local evidence and backups out of the repository
+*.db
+*.db-*
+*.sqlite*
+*.vscdb*
+*.log
+*.jsonl
+workspace.yaml
+*.dpapi
+*.pack
+*.bak
+*.original
+*.tmp
+backups/
